@@ -1,0 +1,17 @@
+# Dependências para o Gerador de Histórias Interativas com Gemini
+
+# Banco de dados
+sqlite3
+
+# Variáveis de ambiente
+python-dotenv
+
+# Requisições HTTP (para API Gemini)
+requests
+
+# Interface de linha de comando (opcional)
+click
+
+# Testes (opcional)
+pytest
+
